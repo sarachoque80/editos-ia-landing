@@ -4,12 +4,13 @@ Static sales page (HTML, CSS and a small script). No build step and no dependenc
 
 - `index.html`: all the copy and sections
 - `styles.css`: colours, fonts and layout
-- `script.js`: sample videos, header button and the mobile buy bar
+- `script.js`: countdown, sample videos and the mobile buy bar
 - `assets/`: images, icons, fonts and sample videos
 
 ## Common changes
 
 - **Checkout link**: search for `pay.hotmart.com` in `index.html` and replace every match.
+- **Countdown**: change the date in `data-until` and the text next to it. Use a real date.
 - **Price**: search for `$37` in `index.html`.
 - **Sales video**: add it inside the hero in `index.html`, under the paragraph with class `lead`.
 - **Testimonials**: only real buyers, with their permission. They go in the section marked `data-slot="testimonios"`.
