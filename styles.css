@@ -226,7 +226,6 @@ blockquote { margin: 0 0 18px; padding: 18px 22px; border-radius: 20px 20px 20px
 .close .btn { margin-top: 14px; }
 .foot { padding: 44px 0 56px; border-top: 1px solid var(--line); }
 .foot em { font-size: 20px; color: #d9ccff; }
-.legal { font-size: 14px; margin: 0; }
 .sticky { display: none; }
 
 @media (max-width: 960px) {
