@@ -13,7 +13,8 @@ Static sales page (HTML, CSS and a small script). No build step and no dependenc
 - **Countdown**: change the date in `data-until` and the text next to it. Use a real date.
 - **Price**: search for `$37` in `index.html`.
 - **Sales video**: add it inside the hero in `index.html`, under the paragraph with class `lead`.
-- **Testimonials**: only real buyers, with their permission. They go in the section marked `data-slot="testimonios"`.
+- **Testimonials**: only real buyers, with their permission. Add the name and quote under each photo in the section `#testimonios`.
+- **Value stack**: the rows are in the list with class `stack`; the right column is the `<strong>` of each row.
 
 ## Preview
 
