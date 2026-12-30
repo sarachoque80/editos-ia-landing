@@ -19,3 +19,7 @@ Static sales page (HTML, CSS and a small script). No build step and no dependenc
 ## Preview
 
 Open `index.html` in a browser, or run `python -m http.server` in this folder.
+
+## Second version
+
+`editosialanding/` is a longer version of the page, served at `/editosialanding/`. It shares the hero, `styles.css`, `script.js` and `assets/` with the main page; `landing.css` holds only its extra pieces.
