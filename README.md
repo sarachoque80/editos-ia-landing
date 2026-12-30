@@ -22,4 +22,4 @@ Open `index.html` in a browser, or run `python -m http.server` in this folder.
 
 ## Second version
 
-`editosialanding/` is a longer version of the page, served at `/editosialanding/`. It shares the hero, `styles.css`, `script.js` and `assets/` with the main page; `landing.css` holds only its extra pieces.
+`editosialanding/` is a longer version of the page, served at `/editosialanding/`. It shares the hero, `styles.css`, `script.js` and `assets/` with the main page; `landing.css` holds only its extra pieces and `landing.js` runs the moving video strip. The strip holds the videos twice so it can loop: change both copies.

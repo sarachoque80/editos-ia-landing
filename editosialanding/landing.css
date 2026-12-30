@@ -50,15 +50,24 @@
 .faq__t { margin: 44px 0 0; }
 .faq__t + .faq { margin-top: 18px; }
 
-/* Video strip */
+/* Video strip: drifts from left to right on its own; landing.js adds the arrows and dragging */
 .tape { position: relative; margin: 40px 0; }
-.tape .reels { display: flex; gap: 20px; margin-block: 0; padding-bottom: 14px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-color: var(--violet) transparent; scrollbar-width: thin; }
-.tape .reel { flex: 0 0 248px; scroll-snap-align: start; }
-.tape__go { position: absolute; left: -22px; top: 220px; display: grid; place-items: center; width: 50px; height: 50px; margin-top: -25px; padding: 0 0 5px; border: 0; border-radius: 50%; background: #fff; color: var(--violet); font: 700 34px/1 "Plus Jakarta Sans", sans-serif; cursor: pointer; box-shadow: 0 8px 26px rgb(0 0 0 / 0.5); transition: opacity 0.2s; }
-.tape__go--next { left: auto; right: -22px; }
-.tape__go:disabled { opacity: 0; pointer-events: none; }
+.tape__view { overflow: hidden; overflow: clip; padding: 4px 0; touch-action: pan-y; -webkit-mask-image: linear-gradient(90deg, #0000, #000 5%, #000 95%, #0000); mask-image: linear-gradient(90deg, #0000, #000 5%, #000 95%, #0000); }
+.tape__track { display: flex; width: max-content; animation: tape 75s linear infinite; will-change: transform; }
+.tape__set { display: flex; gap: 20px; padding-right: 20px; }
+.tape .reel { flex: 0 0 248px; }
+.tape.is-held .tape__track { animation-play-state: paused; }
+@media (hover: hover) { .tape:hover .tape__track { animation-play-state: paused; } }
+@keyframes tape { from { transform: translate3d(-50%, 0, 0); } to { transform: none; } }
+.tape__go { position: absolute; left: 24px; top: 224px; display: grid; place-items: center; width: 50px; height: 50px; margin-top: -25px; padding: 0 0 5px; border: 0; border-radius: 50%; background: #fff; color: var(--violet); font: 700 34px/1 "Plus Jakarta Sans", sans-serif; cursor: pointer; box-shadow: 0 8px 26px rgb(0 0 0 / 0.5); }
+.tape__go--next { left: auto; right: 24px; }
+@media (prefers-reduced-motion: reduce) {
+  .tape__view { overflow-x: auto; touch-action: auto; }
+  .tape__track { animation: none; }
+  .tape__set[aria-hidden] { display: none; }
+}
 
-@media (max-width: 960px) { .trio, .bonus { grid-template-columns: 1fr; } .tape .reel { flex-basis: min(66vw, 270px); } .tape__go { left: -8px; } .tape__go--next { left: auto; right: -8px; } }
+@media (max-width: 960px) { .trio, .bonus { grid-template-columns: 1fr; } .tape__go { left: 10px; } .tape__go--next { left: auto; right: 10px; } }
 @media (max-width: 640px) {
   .cost { grid-template-columns: 1fr; }
   .price { font-size: min(29px, 7.3vw); }

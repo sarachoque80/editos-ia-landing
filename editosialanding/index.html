@@ -15,7 +15,7 @@
 <link rel="icon" type="image/png" href="../assets/icons/favicon.png">
 <link rel="preload" href="../assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../styles.css?v=5">
-<link rel="stylesheet" href="landing.css?v=3">
+<link rel="stylesheet" href="landing.css?v=4">
 </head>
 <body>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -119,8 +119,11 @@
 </section>
 <section class="pad tint" id="videos">
 <div class="wrap">
-<p class="kicker center">Videos hechos con EditOS IA</p><h2 class="center">Ninguno de estos <em>necesitó una cámara.</em></h2><div class="tape">
-<div class="reels" tabindex="0" role="region" aria-label="Videos de ejemplo">
+<p class="kicker center">Videos hechos con EditOS IA</p><h2 class="center">Ninguno de estos <em>necesitó una cámara.</em></h2></div>
+<div class="tape">
+<div class="tape__view" role="region" aria-label="Videos de ejemplo">
+<div class="tape__track">
+<div class="tape__set">
 <figure class="reel"><div class="reel__v"><video src="../assets/video/castor-boda.mp4" poster="../assets/video/castor-boda.webp" preload="none" playsinline></video><button type="button" aria-label="Reproducir: El castor de la boda."></button></div><figcaption><small>Historia animada</small><b>El castor de la boda.</b>Un personaje 3D cuida el pastel y ordena a los invitados.</figcaption></figure>
 <figure class="reel"><div class="reel__v"><video src="../assets/video/origen-mazapan.mp4" poster="../assets/video/origen-mazapan.webp" preload="none" playsinline></video><button type="button" aria-label="Reproducir: El origen del mazapán."></button></div><figcaption><small>Curiosidad histórica</small><b>El origen del mazapán.</b>Un taller familiar en 1942, contado con dibujos.</figcaption></figure>
 <figure class="reel"><div class="reel__v"><video src="../assets/video/pixel-sin-camara.mp4" poster="../assets/video/pixel-sin-camara.webp" preload="none" playsinline></video><button type="button" aria-label="Reproducir: ¿Te da pena la cámara?"></button></div><figcaption><small>Estilo pixel</small><b>¿Te da pena la cámara?</b>Un muñeco de píxeles explica cómo hacer videos sin mostrar la cara.</figcaption></figure>
@@ -133,9 +136,26 @@
 <figure class="reel"><div class="reel__v"><video src="../assets/video/pagado-por-viajar.mp4" poster="../assets/video/pagado-por-viajar.webp" preload="none" playsinline></video><button type="button" aria-label="Reproducir: Que te paguen por viajar."></button></div><figcaption><small>Personaje de palitos</small><b>Que te paguen por viajar.</b>Un trabajo poco conocido, contado con dibujos.</figcaption></figure>
 <figure class="reel"><div class="reel__v"><video src="../assets/video/regreso-al-pueblo.mp4" poster="../assets/video/regreso-al-pueblo.webp" preload="none" playsinline></video><button type="button" aria-label="Reproducir: Regreso al pueblo."></button></div><figcaption><small>Humor animado</small><b>Regreso al pueblo.</b>Una visita, una maleta y los vecinos de siempre.</figcaption></figure>
 </div>
-<button class="tape__go" type="button" data-go="-1" aria-label="Videos anteriores" disabled>‹</button>
-<button class="tape__go tape__go--next" type="button" data-go="1" aria-label="Más videos">›</button>
-</div><p class="center">Cuatro estilos. Cuatro ideas distintas. Cero caras frente a la cámara. Y todos hechos hablándole a Claude en español.</p><p class="center"><a class="btn" href="https://pay.hotmart.com/R109249059Y?checkoutMode=10&amp;bid=1798480569701">Quiero crear los míos</a></p>
+<div class="tape__set" aria-hidden="true">
+<figure class="reel"><div class="reel__v"><video src="../assets/video/castor-boda.mp4" poster="../assets/video/castor-boda.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: El castor de la boda."></button></div><figcaption><small>Historia animada</small><b>El castor de la boda.</b>Un personaje 3D cuida el pastel y ordena a los invitados.</figcaption></figure>
+<figure class="reel"><div class="reel__v"><video src="../assets/video/origen-mazapan.mp4" poster="../assets/video/origen-mazapan.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: El origen del mazapán."></button></div><figcaption><small>Curiosidad histórica</small><b>El origen del mazapán.</b>Un taller familiar en 1942, contado con dibujos.</figcaption></figure>
+<figure class="reel"><div class="reel__v"><video src="../assets/video/pixel-sin-camara.mp4" poster="../assets/video/pixel-sin-camara.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: ¿Te da pena la cámara?"></button></div><figcaption><small>Estilo pixel</small><b>¿Te da pena la cámara?</b>Un muñeco de píxeles explica cómo hacer videos sin mostrar la cara.</figcaption></figure>
+<figure class="reel"><div class="reel__v"><video src="../assets/video/rompe-la-cadena.mp4" poster="../assets/video/rompe-la-cadena.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: ¿Quién rompe la cadena?"></button></div><figcaption><small>Simulación</small><b>¿Quién rompe la cadena?</b>Excusas, ira y disciplina tiran hasta que una gana.</figcaption></figure>
+<figure class="reel"><div class="reel__v"><video src="../assets/video/pelea-mas-larga.mp4" poster="../assets/video/pelea-mas-larga.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: La pelea de box más larga."></button></div><figcaption><small>Curiosidad histórica</small><b>La pelea de box más larga.</b>Más de siete horas, 110 rounds y ningún ganador.</figcaption></figure>
+<figure class="reel"><div class="reel__v"><video src="../assets/video/perro-y-el-reloj.mp4" poster="../assets/video/perro-y-el-reloj.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: ¿Cómo sabe tu perro la hora?"></button></div><figcaption><small>Ciencia animada</small><b>¿Cómo sabe tu perro la hora?</b>No mira el reloj: la huele.</figcaption></figure>
+<figure class="reel"><div class="reel__v"><video src="../assets/video/mamut-o-delivery.mp4" poster="../assets/video/mamut-o-delivery.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: 10.000 a. C. contra 2026."></button></div><figcaption><small>Humor animado</small><b>10.000 a. C. contra 2026.</b>Cazar un mamut antes y pedir comida ahora.</figcaption></figure>
+<figure class="reel"><div class="reel__v"><video src="../assets/video/ia-y-el-agua.mp4" poster="../assets/video/ia-y-el-agua.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: ¿Por qué la IA gasta tanta agua?"></button></div><figcaption><small>Explicación visual</small><b>¿Por qué la IA gasta tanta agua?</b>El viaje del calor, desde el chip hasta las torres.</figcaption></figure>
+<figure class="reel"><div class="reel__v"><video src="../assets/video/orcas-y-cachalote.mp4" poster="../assets/video/orcas-y-cachalote.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: El animal que asusta a las orcas."></button></div><figcaption><small>Mundo animal</small><b>El animal que asusta a las orcas.</b>Los cachalotes y su defensa en grupo.</figcaption></figure>
+<figure class="reel"><div class="reel__v"><video src="../assets/video/pagado-por-viajar.mp4" poster="../assets/video/pagado-por-viajar.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: Que te paguen por viajar."></button></div><figcaption><small>Personaje de palitos</small><b>Que te paguen por viajar.</b>Un trabajo poco conocido, contado con dibujos.</figcaption></figure>
+<figure class="reel"><div class="reel__v"><video src="../assets/video/regreso-al-pueblo.mp4" poster="../assets/video/regreso-al-pueblo.webp" preload="none" playsinline></video><button type="button" tabindex="-1" aria-label="Reproducir: Regreso al pueblo."></button></div><figcaption><small>Humor animado</small><b>Regreso al pueblo.</b>Una visita, una maleta y los vecinos de siempre.</figcaption></figure>
+</div>
+</div>
+</div>
+<button class="tape__go" type="button" data-go="1" aria-label="Videos anteriores">‹</button>
+<button class="tape__go tape__go--next" type="button" data-go="-1" aria-label="Más videos">›</button>
+</div>
+<div class="wrap">
+<p class="center">Cuatro estilos. Cuatro ideas distintas. Cero caras frente a la cámara. Y todos hechos hablándole a Claude en español.</p><p class="center"><a class="btn" href="https://pay.hotmart.com/R109249059Y?checkoutMode=10&amp;bid=1798480569701">Quiero crear los míos</a></p>
 </div>
 </section>
 <section class="pad">
@@ -215,7 +235,7 @@
 <li><p><b>Formación completa paso a paso</b></p><strong>$147</strong></li>
 <li><p><b>Comunidad VIP Makers</b></p><strong>$197</strong></li>
 <li><p><b>Futuras actualizaciones de esta edición</b></p><strong>$97</strong></li>
-<li class="stack__total"><p><b>Valor de referencia total</b></p><strong>$1,273 USD</strong></li>
+<li class="stack__total"><p><b>Precio total:</b></p><strong>$1,273 USD</strong></li>
 </ul><p class="today">Precio hoy: <b>$37 USD</b>. Pago único. Sin mensualidades.</p><p class="center lead">Es decir: menos del 3 % del valor de referencia. Por menos de lo que cuesta una cena, tienes un estudio de video completo dentro de Claude.</p><div class="trio"><article><img src="../assets/icons/claqueta.webp" alt="" width="72" height="72" loading="lazy"><h3>Lo que incluye</h3><p>Dos agentes, seis entregables de formación y bibliotecas, comunidad y actualizaciones. Todo instalado y ordenado para que tú no tengas que armar nada.</p></article><article><img src="../assets/icons/actualizar.webp" alt="" width="72" height="72" loading="lazy"><h3>El tiempo que te ahorra</h3><p>Armar esto por tu cuenta significa semanas de tutoriales, prueba y error, errores en rojo y noches buscando por qué no funciona. Con EditOS IA empiezas con el estudio ya montado y una ruta paso a paso. La pregunta deja de ser «¿cómo lo hago?» y pasa a ser «¿qué video pido hoy?».</p></article><article><img src="../assets/icons/monedas.webp" alt="" width="72" height="72" loading="lazy"><h3>El dinero que puede generar</h3><p>Un solo video vendido a un negocio por $50 ya supera los $37 y te deja $13. Y si vas por plataformas, una de las capturas de arriba muestra un pago procesado de $3,583.57. La diferencia entre mirar los paneles ajenos y ver los tuyos puede ser este protocolo.</p></article></div><p class="center big">Cuando sumas todo lo que hay dentro, $37 no parece un precio. Parece un error.</p><p class="center tiny">los valores de referencia son estimaciones de EditOS IA y no precios de venta por separado.</p>
 </div>
 </section>
@@ -315,6 +335,6 @@
 <div class="sticky" aria-hidden="true"><p><b>$37</b> pago único</p><a class="btn btn--sm" tabindex="-1" href="https://pay.hotmart.com/R109249059Y?checkoutMode=10&amp;bid=1798480569701">Quiero mi acceso</a></div>
 
 <script src="../script.js?v=5" defer></script>
-<script src="landing.js?v=1" defer></script>
+<script src="landing.js?v=2" defer></script>
 </body>
 </html>
