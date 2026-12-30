@@ -53,7 +53,7 @@
 @media (max-width: 960px) { .trio, .bonus { grid-template-columns: 1fr; } }
 @media (max-width: 640px) {
   .cost { grid-template-columns: 1fr; }
-  .price { font-size: 33px; }
+  .price { font-size: min(29px, 7.3vw); }
   .second { margin-top: 48px; }
   .narrow .guarantee { align-items: center; }
   .stack__total b, .stack .stack__total strong { font-size: 18px; }
