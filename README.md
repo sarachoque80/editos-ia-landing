@@ -2,9 +2,11 @@
 
 Static sales page (HTML, CSS and a small script). No build step and no dependencies.
 
-- `index.html`: all the copy and sections
+- `index.html`: all the copy and sections (the long-form page)
 - `styles.css`: colours, fonts and layout
+- `landing.css`: extra pieces (testimonials, video strip)
 - `script.js`: countdown, sample videos and the mobile buy bar
+- `landing.js`: the moving video strip (its videos are listed twice so it can loop: change both copies)
 - `assets/`: images, icons, fonts and sample videos
 
 ## Common changes
@@ -19,7 +21,3 @@ Static sales page (HTML, CSS and a small script). No build step and no dependenc
 ## Preview
 
 Open `index.html` in a browser, or run `python -m http.server` in this folder.
-
-## Second version
-
-`editosialanding/` is a longer version of the page, served at `/editosialanding/`. It shares the hero, `styles.css`, `script.js` and `assets/` with the main page; `landing.css` holds only its extra pieces and `landing.js` runs the moving video strip. The strip holds the videos twice so it can loop: change both copies.
