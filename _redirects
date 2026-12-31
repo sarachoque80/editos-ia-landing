@@ -1,0 +1,6 @@
+# Netlify routes. The long-form page (index.html) is served at /landing
+# with the URL unchanged. Old /editosialanding links go to the main page.
+/landing      /index.html  200
+/landing/     /index.html  200
+/editosialanding    /    301
+/editosialanding/*  /    301
